@@ -5,7 +5,7 @@ Software Engineer and Data Science master's student at Universidad de Sonora, in
 - 💼 At work I maintain and debug large-scale Java/Spring systems on AWS (Coforge, for SkyTouch Technology's hotel operations platform).
 - 🎓 In the master's I work on computer vision and MLOps, lakehouse data engineering, and feature engineering with public data.
 - 🔧 On the side I like going down to first principles, like building a computer from NAND gates.
-- 📜 AWS Certified Machine Learning Engineer and Developer (Associate) · Databricks Fundamentals.
+- 📜 AWS Certified Machine Learning Engineer and Developer (Associate) · Databricks Fundamentals. [All certifications →](https://enriquegiottonini.github.io/certifications/)
 
 ---
 
@@ -40,4 +40,4 @@ Software Engineer and Data Science master's student at Universidad de Sonora, in
 
 #### Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/egiotto/)
+[LinkedIn](https://www.linkedin.com/in/egiotto/) · [Certifications](https://enriquegiottonini.github.io/certifications/)
